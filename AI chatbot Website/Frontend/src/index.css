@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --iron-charcoal: #1a1a1f;
+  --iron-silver: #c4b8a8;
+  --iron-gold: #b8860b;
+  --iron-warm: #2d2a26;
+  --iron-light: #f5f0e8;
+  --iron-muted: #6b6560;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--iron-charcoal);
+  color: var(--iron-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
